@@ -4,34 +4,173 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kebijakan Privasi Catat Usaha</title>
-<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1c1b1f;background:#fff}h1{font-size:1.5rem}h2{font-size:1.1rem;margin-top:1.6em}.muted{color:#5f5f66}@media (prefers-color-scheme:dark){body{color:#e6e1e5;background:#1c1b1f}.muted{color:#aaa}}</style>
+<meta name="description" content="Seluruh catatan keuangan Anda tersimpan di ponsel Anda sendiri.">
+<style>
+
+:root{--bg:#f6f8f7;--card:#ffffff;--text:#161d1c;--muted:#4f5b58;--line:#dce3e1;--brand:#00695c;--brand-soft:#e3f1ef}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1514;--card:#172120;--text:#dde4e2;--muted:#a3b0ad;--line:#2b3735;--brand:#7fd3c4;--brand-soft:#1b2e2b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.7}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:40px 0 28px}
+.app{margin:0;color:var(--brand);font-weight:700;letter-spacing:.02em}
+h1{margin:4px 0 6px;font-size:2rem;line-height:1.25}
+.date{margin:0;color:var(--muted);font-size:.95rem}
+main{padding-top:28px;padding-bottom:48px}
+h2{font-size:1.15rem;line-height:1.4;margin:0 0 10px}
+section{margin-top:32px;scroll-margin-top:16px}
+.num{color:var(--brand)}
+.summary{margin-top:0;background:var(--brand-soft);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.summary ul{margin:0;padding-left:20px}
+.toc{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.toc ol{margin:0;padding-left:22px;columns:2;column-gap:28px}
+.toc li{break-inside:avoid}
+@media (max-width:560px){.toc ol{columns:1}h1{font-size:1.7rem}}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:6px}
+a{color:var(--brand)}
+#hapus-data{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:0 14px 14px 0;padding:18px 20px}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;color:var(--muted);font-size:.9rem}
+footer p{margin:0}
+</style>
 </head>
 <body>
 <!-- Dibuat dari app/src/main/java/com/ettariwa/catatusaha/data/About.kt; jangan diubah langsung. -->
-<h1>Kebijakan Privasi Catat Usaha</h1>
-<p class="muted">Berlaku sejak 2 Desember 2026</p>
-<h2>Ringkasnya</h2>
-<p>Catat Usaha adalah buku kas yang bekerja sepenuhnya di ponsel Anda. Aplikasi ini tidak memiliki izin internet, sehingga tidak dapat mengirim data ke mana pun. Ettariwa tidak menerima, mengumpulkan, menyimpan, atau menjual data Anda. Tidak ada iklan, akun, maupun pelacakan pemakaian.</p>
-<h2>Data yang Anda catat</h2>
-<p>Catatan uang masuk dan keluar, nama usaha, saldo, kolom tambahan, serta hutang dan piutang beserta nama dan nomor telepon yang Anda isi sendiri. Semuanya tersimpan di penyimpanan pribadi aplikasi di ponsel ini dan tidak dapat dibaca aplikasi lain.</p>
-<h2>Cadangan buatan Anda</h2>
-<p>Saat Anda mencadangkan data, Catat Usaha membuat file yang dikunci dengan kata sandi pilihan Anda (enkripsi AES-256). Anda sendiri yang memilih tempat menyimpan atau mengirim file itu, misalnya WhatsApp atau Google Drive. Tanpa kata sandi, isi file tidak dapat dibuka, termasuk oleh Ettariwa.</p>
-<h2>Cadangan otomatis Android</h2>
-<p>Bila cadangan Google diaktifkan di pengaturan ponsel, Android dapat menyimpan salinan data aplikasi ke akun Google Anda agar data ikut pindah saat Anda berganti ponsel. Catat Usaha hanya mengizinkannya bila ponsel memakai kunci layar, sehingga salinan itu terenkripsi. Cadangan ini dikelola Google sesuai pengaturan akun Anda dan dapat dimatikan di Setelan ponsel.</p>
-<h2>Aplikasi Ettariwa lain</h2>
-<p>Aplikasi Ettariwa lain di ponsel ini (misalnya VendorNikah) dapat mengirim catatan pembayaran ke Catat Usaha. Catatan itu baru disimpan setelah Anda memeriksanya dan menekan Simpan. Sebagai balasan, Catat Usaha hanya memberi tahu aplikasi pengirim catatan mana saja yang tersimpan. Catat Usaha tidak pernah mengirim isi buku kas Anda ke aplikasi lain.</p>
-<h2>Berbagi lewat WhatsApp</h2>
-<p>Ringkasan, tagihan hutang, laporan, dan file cadangan hanya dibagikan saat Anda menekan tombol kirim, dan Anda sendiri yang memilih penerimanya.</p>
-<h2>Notifikasi</h2>
-<p>Pengingat mencatat dibuat di ponsel ini pada jam yang Anda pilih, tanpa melalui server.</p>
-<h2>Pembelian Premium</h2>
-<p>Catat Usaha Premium dibeli melalui Google Play. Pembayaran sepenuhnya diproses oleh Google sesuai kebijakan privasi Google, dan Ettariwa tidak menerima data pembayaran Anda. Aplikasi hanya menanyakan ke aplikasi Play Store di ponsel ini apakah Premium sudah dibeli, lalu menyimpan status itu di ponsel.</p>
-<h2>Menghapus data</h2>
-<p>Hapus data aplikasi lewat Setelan ponsel atau copot aplikasinya, maka seluruh catatan di ponsel ini terhapus. File cadangan yang Anda simpan sendiri perlu dihapus sendiri dari tempat penyimpanannya.</p>
-<h2>Anak-anak</h2>
-<p>Catat Usaha ditujukan untuk pelaku usaha dewasa dan tidak dirancang untuk anak-anak.</p>
-<h2>Perubahan dan kontak</h2>
-<p>Bila kebijakan ini berubah, versi terbaru ada di aplikasi (Lainnya, Tentang aplikasi) dan di halaman ini. Pertanyaan dapat dikirim ke alamat email pengembang yang tercantum di halaman Catat Usaha di Google Play.</p>
-<p class="muted">© 2026 Ettariwa</p>
+<header>
+<div class="wrap">
+<p class="app">Catat Usaha</p>
+<h1>Kebijakan Privasi</h1>
+<p class="date">Berlaku sejak 2 Desember 2026</p>
+</div>
+</header>
+<main class="wrap">
+<section class="summary" aria-label="Ringkasan">
+<h2>Ringkasan</h2>
+<ul>
+<li>Seluruh catatan keuangan Anda tersimpan di ponsel Anda sendiri.</li>
+<li>Catat Usaha tidak memiliki izin internet dan tidak mengirim data ke server mana pun, termasuk server kami.</li>
+<li>Kami tidak mengumpulkan, menjual, atau membagikan data pribadi Anda.</li>
+<li>Tanpa akun, tanpa iklan, dan tanpa alat analitik atau pelacakan.</li>
+</ul>
+</section>
+<nav class="toc" aria-label="Daftar isi">
+<h2>Daftar isi</h2>
+<ol>
+<li><a href="#bagian-1">Tentang kebijakan ini</a></li>
+<li><a href="#bagian-2">Informasi yang Anda simpan di Aplikasi</a></li>
+<li><a href="#bagian-3">Informasi yang tidak kami kumpulkan</a></li>
+<li><a href="#bagian-4">Penggunaan informasi</a></li>
+<li><a href="#bagian-5">Keamanan data</a></li>
+<li><a href="#bagian-6">Cadangan otomatis Android</a></li>
+<li><a href="#bagian-7">Berbagi informasi</a></li>
+<li><a href="#bagian-8">Pembelian Premium</a></li>
+<li><a href="#bagian-9">Izin Aplikasi</a></li>
+<li><a href="#hapus-data">Penyimpanan dan penghapusan data</a></li>
+<li><a href="#bagian-11">Hak Anda</a></li>
+<li><a href="#bagian-12">Anak-anak</a></li>
+<li><a href="#bagian-13">Perubahan kebijakan</a></li>
+<li><a href="#bagian-14">Hubungi kami</a></li>
+</ol>
+</nav>
+<section id="bagian-1">
+<h2><span class="num">1.</span> Tentang kebijakan ini</h2>
+<p>Kebijakan Privasi ini menjelaskan bagaimana aplikasi Catat Usaha (&quot;Aplikasi&quot;) yang dikembangkan oleh Ettariwa (&quot;kami&quot;) memperlakukan informasi Anda. Kebijakan ini disusun dengan memperhatikan Kebijakan Data Pengguna Google Play dan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
+</section>
+<section id="bagian-2">
+<h2><span class="num">2.</span> Informasi yang Anda simpan di Aplikasi</h2>
+<p>Aplikasi menyimpan informasi yang Anda masukkan sendiri, yaitu:</p>
+<ul>
+<li>catatan uang masuk, uang keluar, dan uang yang disisihkan, beserta tanggal, nominal, dan keterangannya;</li>
+<li>nama usaha, kas dan rekening, saldo awal, serta kolom tambahan yang Anda buat;</li>
+<li>hutang dan piutang, termasuk nama dan nomor telepon yang Anda ketik sendiri;</li>
+<li>pengaturan Aplikasi, misalnya jam pengingat.</li>
+</ul>
+<p>Informasi tersebut hanya tersimpan di penyimpanan internal Aplikasi di ponsel Anda. Kami tidak dapat melihat atau mengakses informasi tersebut.</p>
+</section>
+<section id="bagian-3">
+<h2><span class="num">3.</span> Informasi yang tidak kami kumpulkan</h2>
+<p>Aplikasi tidak meminta izin akses internet, sehingga tidak dapat mengirimkan data ke luar ponsel. Kami tidak mengumpulkan:</p>
+<ul>
+<li>identitas seperti nama, alamat email, atau akun;</li>
+<li>lokasi, daftar kontak, foto, maupun berkas lain di ponsel Anda;</li>
+<li>pengenal perangkat atau pengenal iklan;</li>
+<li>data pemakaian, statistik, maupun laporan kerusakan Aplikasi.</li>
+</ul>
+<p>Aplikasi tidak memuat iklan dan tidak memuat komponen pihak ketiga untuk analitik atau pelacakan.</p>
+</section>
+<section id="bagian-4">
+<h2><span class="num">4.</span> Penggunaan informasi</h2>
+<p>Informasi yang Anda simpan hanya diolah di dalam ponsel untuk:</p>
+<ul>
+<li>menampilkan buku kas, saldo, hutang, dan piutang;</li>
+<li>menyusun laporan di layar, PDF, atau Excel saat Anda memintanya;</li>
+<li>menampilkan pengingat mencatat pada jam yang Anda pilih;</li>
+<li>membuat dan memulihkan file cadangan saat Anda memintanya.</li>
+</ul>
+</section>
+<section id="bagian-5">
+<h2><span class="num">5.</span> Keamanan data</h2>
+<ul>
+<li>Data Aplikasi disimpan di ruang penyimpanan pribadi yang dilindungi sistem Android dan tidak dapat dibaca aplikasi lain.</li>
+<li>File cadangan dienkripsi dengan AES-256-GCM menggunakan kunci yang diturunkan dari kata sandi pilihan Anda. Kami tidak menyimpan kata sandi tersebut, sehingga cadangan tidak dapat dibuka tanpa kata sandi, termasuk oleh kami.</li>
+<li>File laporan sementara yang dibuat untuk dibagikan dihapus otomatis setelah 24 jam.</li>
+</ul>
+<p>Kami menyarankan Anda memakai kunci layar di ponsel agar data Aplikasi tetap terlindungi bila ponsel hilang.</p>
+</section>
+<section id="bagian-6">
+<h2><span class="num">6.</span> Cadangan otomatis Android</h2>
+<p>Bila cadangan Google diaktifkan di pengaturan ponsel, Android dapat menyimpan salinan data Aplikasi ke akun Google Anda agar data ikut berpindah saat Anda berganti ponsel. Aplikasi hanya mengizinkannya bila ponsel memakai kunci layar, sehingga salinan tersebut terenkripsi. Cadangan ini dikelola oleh Google sesuai pengaturan akun Anda dan dapat dimatikan melalui Setelan ponsel.</p>
+</section>
+<section id="bagian-7">
+<h2><span class="num">7.</span> Berbagi informasi</h2>
+<p>Kami tidak menjual, menyewakan, atau membagikan informasi Anda kepada pihak mana pun.</p>
+<p>Ringkasan, bukti catatan, tagihan, laporan, dan file cadangan hanya dibagikan saat Anda menekan tombol kirim atau bagikan. Anda sendiri yang memilih aplikasi dan penerimanya, dan informasi yang telah dibagikan tunduk pada kebijakan aplikasi penerima.</p>
+<p>Aplikasi lain buatan Ettariwa yang terpasang di ponsel yang sama dapat mengirimkan catatan transaksi ke Catat Usaha. Catatan tersebut baru disimpan setelah Anda memeriksa dan menyetujuinya. Sebagai balasan, Catat Usaha hanya memberi tahu catatan mana yang telah disimpan, dan tidak pernah mengirimkan isi buku kas Anda. Pertukaran ini terjadi di dalam ponsel tanpa melalui internet.</p>
+</section>
+<section id="bagian-8">
+<h2><span class="num">8.</span> Pembelian Premium</h2>
+<p>Catat Usaha Premium dibeli melalui Google Play. Pembayaran sepenuhnya diproses oleh Google, dan kami tidak menerima data kartu, rekening, maupun identitas pembayaran Anda. Aplikasi hanya menanyakan kepada aplikasi Play Store di ponsel apakah Premium telah dibeli, lalu menyimpan status tersebut di ponsel. Pemrosesan pembayaran tunduk pada <a href="https://policies.google.com/privacy" rel="noopener">Kebijakan Privasi Google</a>.</p>
+</section>
+<section id="bagian-9">
+<h2><span class="num">9.</span> Izin Aplikasi</h2>
+<p>Aplikasi hanya meminta dua izin:</p>
+<ul>
+<li>Notifikasi, untuk menampilkan pengingat mencatat;</li>
+<li>Berjalan saat ponsel dinyalakan, untuk menjadwalkan ulang pengingat setelah ponsel dihidupkan kembali.</li>
+</ul>
+</section>
+<section id="hapus-data">
+<h2><span class="num">10.</span> Penyimpanan dan penghapusan data</h2>
+<p>Data tersimpan di ponsel Anda selama Aplikasi terpasang atau sampai Anda menghapusnya. Anda dapat menghapus data kapan saja:</p>
+<ul>
+<li>menghapus catatan satu per satu dari dalam Aplikasi;</li>
+<li>menghapus seluruh data melalui Setelan ponsel, lalu Aplikasi, Catat Usaha, Penyimpanan, Hapus data;</li>
+<li>mencopot pemasangan Aplikasi, yang menghapus seluruh datanya dari ponsel.</li>
+</ul>
+<p>File cadangan yang Anda simpan sendiri, misalnya di Google Drive atau WhatsApp, perlu dihapus dari tempat penyimpanannya. Karena kami tidak menyimpan salinan data Anda, tidak ada data di pihak kami yang perlu dihapus.</p>
+</section>
+<section id="bagian-11">
+<h2><span class="num">11.</span> Hak Anda</h2>
+<p>Sesuai Undang-Undang Pelindungan Data Pribadi, Anda berhak mengakses, memperbaiki, menghapus, dan memperoleh salinan data pribadi Anda. Karena seluruh data berada di ponsel Anda, hak tersebut dapat Anda jalankan langsung: melihat dan mengubah catatan di Aplikasi, menghapusnya, atau mengekspornya sebagai file cadangan maupun laporan. Pertanyaan lain dapat dikirim melalui kontak di bawah.</p>
+</section>
+<section id="bagian-12">
+<h2><span class="num">12.</span> Anak-anak</h2>
+<p>Aplikasi ditujukan bagi pelaku usaha dewasa dan tidak dirancang untuk anak-anak. Karena tidak mengumpulkan data apa pun, kami juga tidak mengumpulkan data anak-anak.</p>
+</section>
+<section id="bagian-13">
+<h2><span class="num">13.</span> Perubahan kebijakan</h2>
+<p>Kami dapat memperbarui kebijakan ini dari waktu ke waktu. Tanggal berlaku di bagian atas akan ikut diperbarui, dan versi terbaru selalu tersedia di Aplikasi (Lainnya, Tentang aplikasi) serta di halaman ini.</p>
+</section>
+<section id="bagian-14">
+<h2><span class="num">14.</span> Hubungi kami</h2>
+<p>Pertanyaan atau masukan tentang kebijakan ini dapat dikirim kepada Ettariwa melalui email <a href="mailto:ettariwa.official@gmail.com">ettariwa.official@gmail.com</a>.</p>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>© 2026 Ettariwa</p>
+</div>
+</footer>
 </body>
 </html>
